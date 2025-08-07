@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Diferença de Dias</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/pt.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Dias do LZ</h1>
+        <p>Escolhe duas data ai meu bem</p>
+
+        <div class="input-group">
+            <label for="data1">Data Inicial:</label>
+            <input type="text" id="data1" placeholder="DD/MM/AAAA" maxlength="10">
+        </div>
+
+        <div class="input-group">
+            <label for="data2">Data Final:</label>
+            <input type="text" id="data2" placeholder="DD/MM/AAAA" maxlength="10">
+        </div>
+
+        <button id="botao-calcular">Calcular</button>
+
+        <p id="mensagem-erro"></p>
+        <h2 id="resultado"></h2>
+    </div>
+    
+    <script src="script.js" defer></script>
+
+</body>
+</html>
